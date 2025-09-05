@@ -1,0 +1,8 @@
+# Node modules
+node_modules
+
+# Logs
+npm-debug.log*
+
+# Mac files
+.DS_Store
